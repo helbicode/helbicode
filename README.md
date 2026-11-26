@@ -341,5 +341,3 @@ rm -rf ~/.helbicode
 - [`docs/skills.md`](docs/skills.md) — format skill
 - [`docs/instructions.md`](docs/instructions.md) — AGENTS.md dan HELBICODE.md
 - [`docs/agents.md`](docs/agents.md) — mode multi-agent
-- [`examples/`](examples/) — contoh config siap salin
-- [`BUILD.md`](BUILD.md) — build dari source dan cross-compile
